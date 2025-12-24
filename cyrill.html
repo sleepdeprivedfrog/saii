@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background: #76a5af;
+    height: 100vh;
+    font-family: 'Press Start 2P', cursive;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* vertical center */
+    align-items: center;       /* horizontal center */
+
+    text-align: center;        /* center text */
+}
+
+#sai {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h2 id="sai"></h2>
+
+<p>Merry Christmas and advance Happy New Year!!!</p>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const name = params.get("name");
+
+    document.getElementById("sai").innerText =
+        "Hello my cherished, " + name + " !!!";
+</script>
+<br><br><br>
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDkwdng0bnBoeGN6N2R3dzFuN2RhemoxYzg3NmVsMnk1anVqZzB0bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MDJ9IbxxvDUQM/200.webp" width="500"> <br> <br>
+
+<p>MWAH MWAH MWAH MWAH may tunog BWAHAHAHAHAHAHAHAHAHAHAHA</p>
+
+
+<br><br><br>
+
+
+</body>
+</html>
